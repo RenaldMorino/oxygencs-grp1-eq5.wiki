@@ -28,6 +28,6 @@ Ceci est un nombre.
 
 #### `DATABASE_URL`: The database connection URL.
 
-Cette variable est l’adresse pour écrire les données dans une base de données privée. Elle devrait être formatée de cette façon : `postgresql : //username:mdp@host : port/db_name`.
+Cette variable est l’adresse pour écrire les données dans une base de données privée. Elle devrait être formatée de cette façon : `postgresql://username:mdp@host:port/db_name`.
 
 > L’utilisation de variables d’environnement permet non seulement de rendre les clés et les données sensibles de l’application sécuritaires, mais elles permettent aussi d’utiliser la même application pour plusieurs systèmes. Dans notre cas, plusieurs habitations différentes.
